@@ -1,0 +1,19 @@
+{
+  "name": "customers",
+  "version": "1.0.0",
+  "main": "customers.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node customers.js",
+    "dev": "nodemon customers.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
